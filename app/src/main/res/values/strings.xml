@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">مِحراب النور</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_quran">القرآن</string>
+    <string name="nav_prayer">الصلاة</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="notification_channel_adhan">تنبيهات الأذان ومواقيت الصلاة</string>
+    <string name="notification_channel_adhan_desc">إشعارات مواقيت الصلاة اليومية وتذكير الأذان</string>
+    <string name="cd_mihrab_hero">واجهة محراب النور الزمردية والذهبية</string>
+    <string name="cd_quran_banner">إطار المصحف الشريف المذهب</string>
+    <string name="cd_qibla_bg">زخرفة نجمة إسلامية لبوصلة القبلة</string>
+    <string name="cd_app_logo">شعار تطبيق مِحراب النور</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_settings">الإعدادات</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_bookmark">علامة مرجعية</string>
+    <string name="cd_play_audio">تشغيل التلاوة</string>
+    <string name="cd_pause_audio">إيقاف التلاوة مؤقتًا</string>
+    <string name="cd_stop_audio">إيقاف التلاوة</string>
+    <string name="cd_font_increase">تكبير الخط</string>
+    <string name="cd_font_decrease">تصغير الخط</string>
+    <string name="cd_reset_counter">إعادة ضبط العداد</string>
+    <string name="cd_locate_gps">تحديد الموقع تلقائيًا</string>
+    <string name="cd_select_city">اختيار المدينة</string>
+</resources>

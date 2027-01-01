@@ -1,0 +1,6 @@
+{
+  "name": "مِحراب النور",
+  "description": "تطبيق إسلامي متكامل يضم القرآن الكريم مع التلاوة الصوتية، مواقيت الصلاة الدقيقة والأذان، بوصلة القبلة الحقيقية، والأذكار والمسبحة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
